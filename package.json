@@ -1,0 +1,24 @@
+{
+  "name": "code-barre-backend",
+  "version": "1.0.0",
+  "description": "Generate code barre and print in product",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghislain07/code-barre-backend.git"
+  },
+  "author": "Ghislain",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ghislain07/code-barre-backend/issues"
+  },
+  "homepage": "https://github.com/ghislain07/code-barre-backend#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
